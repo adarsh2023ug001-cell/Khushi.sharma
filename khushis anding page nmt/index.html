@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Buddy | Comfort that Continues</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon"> <!-- Placeholder Favicon -->
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav id="main-nav" class="site-nav">
+        <div class="nav-container container">
+            <a href="#" class="nav-logo">Cool Buddy</a>
+            <ul class="nav-links">
+                <li><a href="#how-it-works">How it works</a></li>
+                <li><a href="#design-decisions">Design</a></li>
+                <li><a href="#compare">Research</a></li>
+            </ul>
+            <a href="#product-presence" class="btn btn-sm btn-nav-action">Explore</a>
+        </div>
+    </nav>
+
+    <!-- Section 1: Hero -->
+    <!-- Section 1: Hero -->
+    <header id="hero" class="hero-section">
+        <div class="hero-video-container">
+            <video class="hero-bg-media" autoplay muted loop playsinline>
+                <source src="assets/hero-video.mp4" type="video/mp4">
+                <img src="assets/hero.png" alt="Cool Buddy forehead cooling system on a sleeping child">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+
+        <div class="hero-content container">
+            <div class="text-panel blur-glass">
+                <h1 class="hero-headline">
+                    Comfort that stays,<br>even when you step away.
+                </h1>
+
+                <div class="hero-actions">
+                    <a href="#how-it-works" class="btn btn-primary">How it works</a>
+                    <a href="#product-presence" class="btn btn-secondary">Explore the system</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section: Product Definition (Clean) -->
+    <section id="product-definition" class="definition-section">
+        <div class="container text-center fade-in-scroll">
+            <h2 class="definition-primary">A gentle, wearable forehead cooling system</h2>
+            <p class="definition-secondary">designed to support comfort during fever nights.</p>
+        </div>
+    </section>
+
+    <!-- Section 2: Moment Context (Framed & Interactive) -->
+    <section id="moment-context" class="moment-section">
+        <div class="container-framed">
+            <!-- Left: Visual (65%) -->
+            <div class="moment-visual">
+                <div class="moment-visual-inner">
+                    <video class="moment-video-replacement" autoplay muted loop playsinline
+                        poster="assets/moment-framed-bg.png">
+                        <!-- Strict video only, no img fallback -->
+                        <source src="assets/moment-micro.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="moment-visual-overlay"></div>
+            </div>
+
+            <!-- Right: Text (35%) -->
+            <div class="moment-text-col">
+                <div class="moment-text-content">
+                    <h3 class="moment-heading reveal-step-1">Fever nights are different.</h3>
+                    <h4 class="moment-subheading reveal-step-2">They’re less about temperature,<br>more about what
+                        happens in between.</h4>
+                    <p class="moment-support reveal-step-3">The moments when care needs to continue without constant
+                        intervention.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Context Recognition (Interactive Cards) -->
+    <section id="context-recognition" class="context-recognition-section section-spacing">
+        <div class="container">
+            <h2 class="context-section-heading">Why nights feel heavier</h2>
+            <div class="context-grid">
+                <!-- Card 1 -->
+                <div class="context-card fade-in-scroll">
+                    <div class="card-visual-wrapper">
+                        <div class="card-image-placeholder card-1-bg"></div>
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Every 5–10 Minutes</h3>
+                        <p class="card-description">The cycle of checking, adjusting, and waiting that turns hours into
+                            an endurance test.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="context-card fade-in-scroll" style="transition-delay: 0.1s;">
+                    <div class="card-visual-wrapper">
+                        <div class="card-image-placeholder card-2-bg"></div>
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Short-Lived Solutions</h3>
+                        <p class="card-description">Relief that fades quickly, bringing you back to the same question.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="context-card fade-in-scroll" style="transition-delay: 0.2s;">
+                    <div class="card-visual-wrapper">
+                        <div class="card-image-placeholder card-3-bg"></div>
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Nighttime Amplifies Everything</h3>
+                        <p class="card-description">Low light and fatigue make every decision feel heavier.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Section: Product Presence (Flagship Reveal) -->
+    <section id="product-presence" class="product-reveal-section">
+        <div class="container text-center">
+            <div class="reveal-content">
+                <h2 class="reveal-headline fade-in-scroll">Wearable Cooling System</h2>
+                <p class="reveal-subline fade-in-scroll" style="transition-delay: 0.2s;">
+                    A continuous, wearable cooling system to support children during fever nights.
+                </p>
+
+                <div class="product-viewer-container">
+                    <div id="product-viewer" class="product-viewer">
+                        <div class="product-stage">
+                            <video class="product-video" autoplay muted loop playsinline>
+                                <source src="assets/product-reveal.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Made to Touch (Materials & Trust) -->
+    <section id="made-to-touch" class="touch-section section-spacing">
+        <div class="container fade-in-scroll">
+            <h2 class="touch-headline">Made to Touch</h2>
+
+            <div class="touch-split">
+                <!-- Left: Visual Stack -->
+                <div class="touch-visual-col">
+                    <div class="touch-visual-stack">
+                        <!-- Image 1 -->
+                        <div class="touch-img active" data-index="0">
+                            <div class="touch-visual-placeholder touch-bg-1"></div>
+                            <div class="touch-overlay"></div>
+                        </div>
+                        <!-- Image 2 -->
+                        <div class="touch-img" data-index="1">
+                            <div class="touch-visual-placeholder touch-bg-2"></div>
+                            <div class="touch-overlay"></div>
+                        </div>
+                        <!-- Image 3 -->
+                        <div class="touch-img" data-index="2">
+                            <div class="touch-visual-placeholder touch-bg-3"></div>
+                            <div class="touch-overlay"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Interactive List -->
+                <div class="touch-content-col">
+                    <ul class="touch-list">
+                        <!-- Item 1 -->
+                        <li class="touch-list-item active" data-index="0">
+                            <h3 class="touch-label">Textile-first surface</h3>
+                            <div class="touch-sub-wrapper">
+                                <p class="touch-subheadline">Soft, breathable fabric designed for prolonged contact.</p>
+                            </div>
+                        </li>
+
+                        <!-- Item 2 -->
+                        <li class="touch-list-item" data-index="1">
+                            <h3 class="touch-label">Gentle skin contact</h3>
+                            <div class="touch-sub-wrapper">
+                                <p class="touch-subheadline">Sits naturally without pressure or irritation.</p>
+                            </div>
+                        </li>
+
+                        <!-- Item 3 -->
+                        <li class="touch-list-item" data-index="2">
+                            <h3 class="touch-label">Night-safe materials</h3>
+                            <div class="touch-sub-wrapper">
+                                <p class="touch-subheadline">Chosen to remain comfortable through long, low-movement
+                                    hours.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+
+
+    <!-- Section: How It Works (Horizontal Scroller) -->
+    <section id="how-it-works" class="hiw-section section-spacing">
+        <div class="container text-center">
+            <h2 class="hiw-headline fade-in-scroll">How It Works</h2>
+        </div>
+
+        <div class="hiw-scroller-container fade-in-scroll" style="transition-delay: 0.1s;">
+            <div class="hiw-scroller">
+                <!-- Card 01 -->
+                <div class="hiw-card hiw-card-1" data-index="0">
+                    <div class="hiw-glass-panel">
+                        <span class="hiw-card-num">01 · Wear</span>
+                        <p class="hiw-card-text">Soft textile band sits comfortably on the forehead.</p>
+                    </div>
+                </div>
+                <!-- Card 02 -->
+                <div class="hiw-card hiw-card-2" data-index="1">
+                    <div class="hiw-glass-panel">
+                        <span class="hiw-card-num">02 · Activate</span>
+                        <p class="hiw-card-text">Cooling begins automatically — no setup, no settings.</p>
+                    </div>
+                </div>
+                <!-- Card 03 -->
+                <div class="hiw-card hiw-card-3" data-index="2">
+                    <div class="hiw-glass-panel">
+                        <span class="hiw-card-num">03 · Sustain</span>
+                        <p class="hiw-card-text">Maintains gentle cooling continuously through the night.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Trustworthy (Design Logic) -->
+    <section id="trust-design" class="trust-section section-spacing">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item fade-in-scroll">
+                    <div class="trust-gesture visual-placeholder"></div>
+                    <p>Familiar placement</p>
+                </div>
+                <div class="trust-item fade-in-scroll" style="transition-delay: 0.1s;">
+                    <div class="trust-gesture visual-placeholder"></div>
+                    <p>Soft, textile-first contact</p>
+                </div>
+                <div class="trust-item fade-in-scroll" style="transition-delay: 0.2s;">
+                    <div class="trust-gesture visual-placeholder"></div>
+                    <p>Designed for low-light nights</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Context/Fit -->
+    <section id="context-fit" class="context-section section-spacing">
+        <div class="container">
+            <div class="context-columns">
+                <div class="context-col fade-in-scroll">
+                    <span class="context-label">When you need to measure</span>
+                    <h4>Thermometers</h4>
+                </div>
+                <div class="context-col fade-in-scroll" style="transition-delay: 0.1s;">
+                    <span class="context-label">When you need brief relief</span>
+                    <h4>Patches, sponging</h4>
+                </div>
+                <div class="context-col highlight fade-in-scroll" style="transition-delay: 0.2s;">
+                    <span class="context-label">When support needs to continue</span>
+                    <h4>Cool Buddy</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Closing -->
+    <section id="closing" class="closing-section section-spacing text-center">
+        <div class="container fade-in-scroll">
+            <div class="closing-visual visual-placeholder"></div>
+            <h2 class="closing-head">A calmer way to get through fever nights.</h2>
+            <div class="closing-actions">
+                <button class="btn btn-primary">Explore Cool Buddy</button>
+                <button class="btn btn-secondary">View design & research</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>Cool Buddy Project</p>
+                <p class="footer-disclaimer">Concept Design. Not a medical device.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>

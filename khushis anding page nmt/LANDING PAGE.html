@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Buddy | Comfort that Continues</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav id="main-nav" class="site-nav">
+        <div class="nav-container container">
+            <a href="#" class="nav-logo">Cool Buddy</a>
+            <ul class="nav-links">
+                <li><a href="#how-it-works">How it works</a></li>
+                <li><a href="#design-decisions">Design</a></li>
+                <li><a href="#compare">Research</a></li>
+            </ul>
+            <a href="#product-presence" class="btn btn-sm btn-nav-action">Explore</a>
+        </div>
+    </nav>
+
+    <!-- Section 1: Hero -->
+    <!-- Section 1: Hero -->
+    <header id="hero" class="hero-section">
+        <div class="hero-video-container">
+            <video class="hero-bg-media" autoplay muted loop playsinline>
+                <source src="assets/hero-video.mp4" type="video/mp4">
+                <img src="assets/hero.png" alt="Cool Buddy forehead cooling system on a sleeping child">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+
+        <div class="hero-content container">
+            <div class="text-panel blur-glass hero-text-diffusion">
+                <h1 class="hero-headline fade-in-scroll">
+                    Comfort that stays,<br>even when you step away.
+                </h1>
+
+                <div class="hero-actions fade-in-scroll" style="transition-delay: 0.2s;">
+                    <a href="#how-it-works" class="btn btn-primary">How it works</a>
+                    <a href="#product-presence" class="btn btn-secondary">Explore the system</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section: Product Definition (Clean) -->
+    <section id="product-definition" class="definition-section">
+        <div class="container text-center fade-in-scroll">
+            <h2 class="definition-primary">A gentle, wearable forehead cooling system</h2>
+            <p class="definition-secondary">designed to support comfort during fever nights.</p>
+        </div>
+    </section>
+
+    <!-- Section 2: Moment Context (Framed & Interactive) -->
+    <section id="moment-context" class="moment-section">
+        <div class="container-framed">
+            <!-- Left: Visual (65%) -->
+            <div class="moment-visual">
+                <div class="moment-visual-inner">
+                    <video class="moment-video-replacement" autoplay muted loop playsinline
+                        poster="assets/moment-framed-bg.png">
+                        <!-- Strict video only, no img fallback -->
+                        <source src="assets/moment-micro.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="moment-visual-overlay"></div>
+            </div>
+
+            <!-- Right: Text (35%) -->
+            <div class="moment-text-col">
+                <div class="moment-text-content">
+                    <h3 class="moment-heading reveal-step-1">Fever nights are different.</h3>
+                    <h4 class="moment-subheading reveal-step-2">They’re less about temperature,<br>more about what
+                        happens in between.</h4>
+                    <p class="moment-support reveal-step-3">The moments when care needs to continue without constant
+                        intervention.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Context Recognition (Interactive Cards) -->
+    <section id="context-recognition" class="context-recognition-section section-spacing">
+        <div class="container">
+            <h2 class="context-section-heading">Why nights feel heavier</h2>
+            <div class="context-grid">
+                <!-- Card 1 -->
+                <div class="context-card fade-in-scroll">
+                    <div class="card-visual-wrapper">
+                        <div class="card-image-placeholder card-1-bg"></div>
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Every 5–10 Minutes</h3>
+                        <p class="card-description">The cycle of checking, adjusting, and waiting that turns hours into
+                            an endurance test.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="context-card fade-in-scroll" style="transition-delay: 0.1s;">
+                    <div class="card-visual-wrapper">
+                        <div class="card-image-placeholder card-2-bg"></div>
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Short-Lived Solutions</h3>
+                        <p class="card-description">Relief that fades quickly, bringing you back to the same question.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="context-card fade-in-scroll" style="transition-delay: 0.2s;">
+                    <div class="card-visual-wrapper">
+                        <div class="card-image-placeholder card-3-bg"></div>
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Nighttime Amplifies Everything</h3>
+                        <p class="card-description">Low light and fatigue make every decision feel heavier.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Section: Product Presence (Flagship Reveal) -->
+    <section id="product-presence" class="product-reveal-section">
+        <div class="container text-center">
+            <div class="reveal-content">
+                <h2 class="reveal-headline fade-in-scroll">Wearable Cooling System</h2>
+                <p class="reveal-subline fade-in-scroll" style="transition-delay: 0.2s;">
+                    A continuous, wearable cooling system to support children during fever nights.
+                </p>
+
+                <div class="product-viewer-container">
+                    <div id="product-viewer" class="product-viewer">
+                        <div class="product-stage">
+                            <video class="product-video" autoplay muted loop playsinline>
+                                <source src="assets/product-reveal.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Made to Touch (Materials & Trust) -->
+    <section id="made-to-touch" class="touch-section section-spacing">
+        <div class="container fade-in-scroll">
+            <h2 class="touch-headline">Made to Touch</h2>
+
+            <div class="touch-split">
+                <!-- Left: Visual Stack -->
+                <div class="touch-visual-col">
+                    <div class="touch-visual-stack">
+                        <!-- Image 1 -->
+                        <div class="touch-img active" data-index="0">
+                            <div class="touch-visual-placeholder touch-bg-1"></div>
+                            <div class="touch-overlay"></div>
+                        </div>
+                        <!-- Image 2 -->
+                        <div class="touch-img" data-index="1">
+                            <div class="touch-visual-placeholder touch-bg-2"></div>
+                            <div class="touch-overlay"></div>
+                        </div>
+                        <!-- Image 3 -->
+                        <div class="touch-img" data-index="2">
+                            <div class="touch-visual-placeholder touch-bg-3"></div>
+                            <div class="touch-overlay"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Interactive List -->
+                <div class="touch-content-col">
+                    <ul class="touch-list">
+                        <!-- Item 1 -->
+                        <li class="touch-list-item active" data-index="0">
+                            <h3 class="touch-label">Textile-first surface</h3>
+                            <div class="touch-sub-wrapper">
+                                <p class="touch-subheadline">Soft, breathable fabric designed for prolonged contact.</p>
+                            </div>
+                        </li>
+
+                        <!-- Item 2 -->
+                        <li class="touch-list-item" data-index="1">
+                            <h3 class="touch-label">Gentle skin contact</h3>
+                            <div class="touch-sub-wrapper">
+                                <p class="touch-subheadline">Sits naturally without pressure or irritation.</p>
+                            </div>
+                        </li>
+
+                        <!-- Item 3 -->
+                        <li class="touch-list-item" data-index="2">
+                            <h3 class="touch-label">Night-safe materials</h3>
+                            <div class="touch-sub-wrapper">
+                                <p class="touch-subheadline">Chosen to remain comfortable through long, low-movement
+                                    hours.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+
+    <!-- Section: Reassurance as Interface (Dark Theme) -->
+    <section id="reassurance-interface" class="reassurance-section section-spacing">
+        <!-- Ambient Background Depth -->
+        <div class="reassurance-bg-depth"></div>
+        <div class="reassurance-grain"></div>
+
+        <div class="container">
+            <div class="reassurance-content">
+                <header class="reassurance-header">
+                    <h2 class="reassurance-headline reveal-atmospheric">A gentle glow, when you need it.</h2>
+                    <p class="reassurance-subline">No screens. No notifications. No data overload.</p>
+                </header>
+
+                <div class="reassurance-stage">
+                    <!-- Glow Visualization -->
+                    <div class="glow-container">
+                        <div class="glow-bloom"></div>
+                        <div class="glow-orb" id="glow-orb"></div>
+                    </div>
+
+                    <!-- State Indicator Dots (Subtle) -->
+                    <div class="reassurance-dots">
+                        <button class="glow-dot active" data-state="0" aria-label="Cooling Active"></button>
+                        <button class="glow-dot" data-state="1" aria-label="Small Adjustment"></button>
+                        <button class="glow-dot" data-state="2" aria-label="Session Complete"></button>
+                        <button class="glow-dot" data-state="3" aria-label="Refill Needed"></button>
+                    </div>
+
+                    <!-- State Sync Descriptions -->
+                    <div class="glow-states">
+                        <div class="glow-state active" data-state="cooling">
+                            <h3 class="state-title">Cooling Active</h3>
+                            <p class="state-desc">A soft pulsing green indicates the system is maintaining the ideal
+                                temperature.</p>
+                        </div>
+                        <div class="glow-state" data-state="adjustment">
+                            <h3 class="state-title">Small Adjustment</h3>
+                            <p class="state-desc">A warm amber light signals a gentle shift in cooling intensity.</p>
+                        </div>
+                        <div class="glow-state" data-state="complete">
+                            <h3 class="state-title">Session Complete</h3>
+                            <p class="state-desc">A steady blue glow lets you know the fever has settled.</p>
+                        </div>
+                        <div class="glow-state" data-state="refill">
+                            <h3 class="state-title">Refill Needed</h3>
+                            <p class="state-desc">A soft coral pulse reminds you when it's time for more water.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <footer class="reassurance-footer">
+                    <p class="reassurance-closing">
+                        Meaning is introduced once. After that, color and motion speak for themselves.
+                    </p>
+                </footer>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: How It Works (Interactive Step Reveal) -->
+    <section id="how-it-works" class="how-it-works-section section-spacing">
+        <div class="container">
+            <h2 class="how-it-works-headline">How It Works</h2>
+
+            <div class="how-it-works-interactive-container">
+                <!-- Bounded Interaction Stage -->
+                <div class="how-interaction-stage">
+                    <!-- Circular Visual Stack -->
+                    <div class="how-visual-frame">
+                        <div class="visual-stack">
+                            <div class="visual-item active" data-step="0">
+                                <video class="step-media" autoplay muted loop playsinline>
+                                    <source src="assets/product-video.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="visual-item" data-step="1">
+                                <video class="step-media" muted loop playsinline>
+                                    <source src="assets/product-reveal.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="visual-item" data-step="2">
+                                <video class="step-media" muted loop playsinline>
+                                    <source src="assets/wearable-cooling-demo.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Floating Step Cards (Now Bounded) -->
+                    <div class="how-interactive-steps">
+                        <!-- Step 01: Wear -->
+                        <div class="how-card-interactive active" data-step="0">
+                            <span class="step-tag">01</span>
+                            <h3 class="step-action">Wear</h3>
+                            <p class="step-info">Soft textile band sits comfortably on the forehead.</p>
+                        </div>
+
+                        <!-- Step 02: Activate -->
+                        <div class="how-card-interactive" data-step="1">
+                            <span class="step-tag">02</span>
+                            <h3 class="step-action">Activate</h3>
+                            <p class="step-info">Cooling begins automatically — no setup, no settings.</p>
+                        </div>
+
+                        <!-- Step 03: Sustain -->
+                        <div class="how-card-interactive" data-step="2">
+                            <span class="step-tag">03</span>
+                            <h3 class="step-action">Sustain</h3>
+                            <p class="step-info">Maintains gentle cooling continuously through the night.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step Navigation Dots -->
+                    <div class="step-nav-dots">
+                        <button class="dot-indicator active" data-step="0" aria-label="Step 1"></button>
+                        <button class="dot-indicator" data-step="1" aria-label="Step 2"></button>
+                        <button class="dot-indicator" data-step="2" aria-label="Step 3"></button>
+                    </div>
+                </div>
+
+                <!-- Supporting Line (Now Outside and Below with clear spacing) -->
+                <p class="how-it-works-closing fade-in-scroll">
+                    Once worn, Cool Buddy delivers controlled cooling without waking, reapplying, or checking.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Section: Product Parameters -->
+    <section id="product-parameters" class="parameters-section">
+        <div class="container fade-in-scroll">
+            <div class="parameters-grid">
+                <!-- Param 1 -->
+                <div class="parameter-item">
+                    <div class="parameter-divider"></div>
+                    <span class="parameter-value">2–4°C</span>
+                    <span class="parameter-label">Temperature support range</span>
+                </div>
+
+                <!-- Param 2 -->
+                <div class="parameter-item">
+                    <div class="parameter-divider"></div>
+                    <span class="parameter-value">8–12 hours</span>
+                    <span class="parameter-label">Typical overnight runtime</span>
+                </div>
+
+                <!-- Param 3 -->
+                <div class="parameter-item">
+                    <div class="parameter-divider"></div>
+                    <span class="parameter-value">0.33 ml</span>
+                    <span class="parameter-label">Controlled water release per pulse</span>
+                </div>
+
+                <!-- Param 4 -->
+                <div class="parameter-item">
+                    <div class="parameter-divider"></div>
+                    <span class="parameter-value">1–6 years</span>
+                    <span class="parameter-label">Designed age range</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Caregiver Experiences (Editorial Layout) -->
+    <section id="caregiver-experiences" class="caregiver-section section-spacing">
+        <div class="container fade-in-scroll">
+            <header class="caregiver-header">
+                <h2 class="caregiver-title">From Caregivers</h2>
+            </header>
+
+            <div class="caregiver-grid">
+                <!-- Card 1 -->
+                <article class="experience-card">
+                    <div class="quote-icon">“</div>
+                    <p class="experience-quote">I used to wake up every hour just to check his forehead. With Cool
+                        Buddy, I can rest knowing she's comfortable. Game-changer for fever nights.</p>
+                    <div class="caregiver-attribution">
+                        <div class="attribution-text">
+                            <span class="attribution-role">Mother of 3-year-old, Mumbai</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="experience-card">
+                    <div class="quote-icon">“</div>
+                    <p class="experience-quote">My mother-in-law was skeptical of 'gadgets' but she loves this. It
+                        feels natural to her — like the sponging she's always done, but better.</p>
+                    <div class="caregiver-attribution">
+                        <div class="attribution-text">
+                            <span class="attribution-role">Father of 4-year-old, Jaipur</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="experience-card">
+                    <div class="quote-icon">“</div>
+                    <p class="experience-quote">No more messy gel patches or constantly reapplying compresses at 3
+                        AM. This just works quietly, helping us both rest.</p>
+                    <div class="caregiver-attribution">
+                        <div class="attribution-text">
+                            <span class="attribution-role">Mother of twins, Bangalore</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: FAQ -->
+    <section id="faq" class="faq-section section-spacing">
+        <div class="container fade-in-scroll">
+            <div class="faq-header">
+                <h2 class="faq-title">Questions, answered.</h2>
+                <p class="faq-subline">Clear answers to common caregiving questions.</p>
+            </div>
+
+            <div class="faq-accordion">
+                <!-- FAQ 1 -->
+                <div class="faq-item active">
+                    <button class="faq-question">
+                        <span>Is Cool Buddy a medical device?</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>No. Cool Buddy is a comfort-focused product designed to support gentle cooling during
+                                fever episodes.</p>
+                            <p>It is not intended to diagnose, treat, or cure any medical condition. Always consult
+                                a pediatrician for medical guidance.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Is it safe for my child?</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Cool Buddy is designed with soft textiles, controlled evaporation, and low-intensity
+                                cooling.</p>
+                            <p>It avoids cold shock, ice packs, or chemical gels. It is intended for supervised use
+                                as a comfort aid, alongside medical advice when needed.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What if my child moves during sleep?</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>The wearable design allows for natural movement during sleep.</p>
+                            <p>If repositioning is needed, the system provides a gentle signal so caregivers can
+                                adjust without waking the child fully.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can it be used along with fever medication?</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Yes. Cool Buddy is designed to complement standard fever care routines.</p>
+                            <p>It does not interfere with prescribed medication or medical treatment.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Who is it designed for?</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Cool Buddy is designed for children aged 1–6 years, under caregiver supervision.</p>
+                            <p>It is intended for home use during common fever episodes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Does it require constant monitoring?</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>No. Once set up, Cool Buddy is designed to provide continuous comfort without
+                                repeated checking or reapplication.</p>
+                            <p>Caregivers can step back while remaining attentive.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Stay Informed -->
+    <section id="stay-informed" class="informed-section section-spacing">
+        <div class="container fade-in-scroll">
+            <div class="informed-content">
+                <h2 class="informed-title">Stay informed about Cool Buddy</h2>
+                <p class="informed-subline">A gentle comfort system designed for fever nights.</p>
+
+                <form class="informed-form" onsubmit="return false;">
+                    <input type="email" placeholder="Enter your email" class="informed-input" required>
+                    <button type="submit" class="btn btn-primary informed-btn">Notify me when it’s
+                        available</button>
+                </form>
+
+                <p class="informed-supporting">No payment required. We’ll only reach out when Cool Buddy is ready.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1: About -->
+                <div class="footer-col about">
+                    <h3 class="footer-brand">Cool Buddy</h3>
+                    <p>Gentle comfort for fever nights.<br>Designed with care for families everywhere.</p>
+                    <p class="footer-disclaimer-text">Comfort-focused product. Not a medical device.</p>
+                </div>
+
+                <!-- Column 2: Product -->
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Design Process</a></li>
+                        <li><a href="#">Research</a></li>
+                        <li><a href="#">Specifications</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Support -->
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Legal -->
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Safety Guidelines</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cool Buddy. Designed with care by Khushi Sharma.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
